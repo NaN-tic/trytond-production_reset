@@ -80,7 +80,7 @@ msgstr "Reinicia produccions"
 
 msgctxt "model:ir.action,name:act_production_reset_wizard"
 msgid "Production Reset"
-msgstr "Reinicia produccion"
+msgstr "Reinicia la producció"
 
 msgctxt "model:ir.model.button,string:reset_wizard_button"
 msgid "Reset"
@@ -92,7 +92,7 @@ msgstr "Reinicia produccions"
 
 msgctxt "model:production.reset,name:"
 msgid "Production Reset"
-msgstr "Reinicia produccion"
+msgstr "Reinicia la producció"
 
 msgctxt "model:production.reset.wizard.start,name:"
 msgid "Production Reset Start"
@@ -129,3 +129,15 @@ msgstr "Confirma"
 msgctxt "wizard_button:production.reset.wizard,start,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+msgctxt "field:production.operation,production_reset:"
+msgid "Production Reset"
+msgstr "Reinicia la producció"
+
+msgctxt "model:production.reset,string:"
+msgid "Production Reset"
+msgstr "Reinicia la producció"
+
+msgctxt "model:production.reset.wizard.start,string:"
+msgid "Production Reset Wizard Start"
+msgstr "Inici de l'assistent de reinici de la producció"
