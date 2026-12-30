@@ -129,3 +129,15 @@ msgstr "Confirmar"
 msgctxt "wizard_button:production.reset.wizard,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "field:production.operation,production_reset:"
+msgid "Production Reset"
+msgstr "Reiniciar la producción"
+
+msgctxt "model:production.reset,string:"
+msgid "Production Reset"
+msgstr "Reiniciar la producción"
+
+msgctxt "model:production.reset.wizard.start,string:"
+msgid "Production Reset Wizard Start"
+msgstr "Inicio del asistente de reinicio de la producción"
